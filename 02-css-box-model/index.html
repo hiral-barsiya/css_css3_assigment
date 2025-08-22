@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card - CSS Box Model Lab</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="page-title">Profile Card Showcase</h1>
+        <p class="page-description">Demonstrating CSS Box Model with content-box and border-box</p>
+        
+        <div class="cards-container">
+            <!-- Profile Card with content-box -->
+            <div class="profile-card content-box-demo">
+                <div class="card-header">
+                    <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                         alt="Sarah Johnson Profile Picture" class="profile-picture">
+                </div>
+                <div class="card-body">
+                    <h2 class="user-name">Sarah Johnson</h2>
+                    <p class="user-title">UX Designer</p>
+                    <p class="user-bio">Passionate about creating intuitive and beautiful user experiences. I love combining creativity with functionality to solve complex design challenges.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">127</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5.2K</span>
+                            <span class="stat-label">Followers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">892</span>
+                            <span class="stat-label">Following</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="follow-btn primary-btn">Follow</button>
+                    <button class="message-btn secondary-btn">Message</button>
+                </div>
+                <div class="box-model-label">content-box</div>
+            </div>
+
+            <!-- Profile Card with border-box -->
+            <div class="profile-card border-box-demo">
+                <div class="card-header">
+                    <img src="https://images.pexels.com/photos/1212984/pexels-photo-1212984.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                         alt="Alex Chen Profile Picture" class="profile-picture">
+                </div>
+                <div class="card-body">
+                    <h2 class="user-name">Alex Chen</h2>
+                    <p class="user-title">Full Stack Developer</p>
+                    <p class="user-bio">Building scalable web applications with modern technologies. Always learning and exploring new ways to write clean, efficient code.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">89</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">3.1K</span>
+                            <span class="stat-label">Followers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1.2K</span>
+                            <span class="stat-label">Following</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="follow-btn primary-btn">Follow</button>
+                    <button class="message-btn secondary-btn">Message</button>
+                </div>
+                <div class="box-model-label">border-box</div>
+            </div>
+        </div>
+
+        <div class="explanation">
+            <h3>Box Model Demonstration</h3>
+            <div class="explanation-grid">
+                <div class="explanation-card">
+                    <h4>content-box (Default)</h4>
+                    <p>Width and height apply only to the content. Padding and border are added to the total size.</p>
+                    <div class="visual-demo content-box-visual">
+                        <div class="demo-content">Content</div>
+                    </div>
+                </div>
+                <div class="explanation-card">
+                    <h4>border-box</h4>
+                    <p>Width and height include content, padding, and border. More predictable for layouts.</p>
+                    <div class="visual-demo border-box-visual">
+                        <div class="demo-content">Content</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

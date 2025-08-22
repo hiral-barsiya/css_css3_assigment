@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design - Media Queries Lab</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <h1>ResponsiveWeb</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#portfolio" class="nav-link">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Responsive Web Design</h1>
+                        <p class="hero-subtitle">Creating beautiful, adaptive layouts that work perfectly on every device</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary">Get Started</button>
+                            <button class="btn btn-secondary">Learn More</button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                             alt="Responsive Design Illustration">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Content Section with Two Columns -->
+            <section class="content-section">
+                <div class="content-container">
+                    <div class="content-columns">
+                        <div class="content-column main-content-area">
+                            <article class="article">
+                                <h2>The Power of Responsive Design</h2>
+                                <p class="lead">In today's multi-device world, responsive design isn't just a nice-to-have feature—it's absolutely essential for creating successful web experiences.</p>
+                                
+                                <h3>Why Responsive Design Matters</h3>
+                                <p>With users accessing websites from desktop computers, laptops, tablets, and smartphones, your site needs to look and function beautifully on every screen size. Responsive design ensures that your content is accessible, readable, and engaging regardless of the device being used.</p>
+                                
+                                <h3>Key Benefits</h3>
+                                <ul class="benefits-list">
+                                    <li><strong>Better User Experience:</strong> Content adapts seamlessly to any screen size</li>
+                                    <li><strong>Improved SEO:</strong> Google prioritizes mobile-friendly websites in search results</li>
+                                    <li><strong>Cost-Effective:</strong> One website works for all devices, reducing development costs</li>
+                                    <li><strong>Future-Proof:</strong> Adapts to new devices and screen sizes automatically</li>
+                                    <li><strong>Increased Conversions:</strong> Users are more likely to engage with well-designed, responsive sites</li>
+                                </ul>
+
+                                <h3>Media Query Breakpoints</h3>
+                                <p>This page demonstrates responsive design using strategic breakpoints:</p>
+                                
+                                <div class="breakpoints-demo">
+                                    <div class="breakpoint-item">
+                                        <h4>Desktop (1200px+)</h4>
+                                        <p>Full layout with side-by-side columns and large typography</p>
+                                    </div>
+                                    <div class="breakpoint-item">
+                                        <h4>Tablet (768px - 1199px)</h4>
+                                        <p>Adjusted spacing and medium typography</p>
+                                    </div>
+                                    <div class="breakpoint-item">
+                                        <h4>Mobile (< 768px)</h4>
+                                        <p>Stacked layout with optimized touch targets and smaller fonts</p>
+                                    </div>
+                                </div>
+
+                                <blockquote class="quote">
+                                    "The control which designers know in the print medium, and often desire in the web medium, is simply a function of the limitation of the printed page. We should embrace the fact that the web doesn't have the same constraints, and design for this flexibility."
+                                    <cite>— John Allsopp, A Dao of Web Design</cite>
+                                </blockquote>
+
+                                <h3>Responsive Typography</h3>
+                                <p>Notice how the text size adjusts as you resize your browser window. On smaller screens, fonts become more readable for mobile devices, while larger screens can accommodate bigger, more impactful typography.</p>
+
+                                <p>Modern CSS techniques like clamp(), viewport units, and media queries work together to create fluid, readable text that scales appropriately across all device sizes.</p>
+                            </article>
+                        </div>
+
+                        <aside class="content-column sidebar">
+                            <div class="widget">
+                                <h3>Quick Stats</h3>
+                                <div class="stats-grid">
+                                    <div class="stat">
+                                        <span class="stat-number">60%</span>
+                                        <span class="stat-label">Mobile Traffic</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">3s</span>
+                                        <span class="stat-label">Page Load Time</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">75%</span>
+                                        <span class="stat-label">Better UX</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">1st</span>
+                                        <span class="stat-label">Google Ranking</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="widget">
+                                <h3>Device Preview</h3>
+                                <div class="device-preview">
+                                    <div class="device desktop">
+                                        <div class="device-screen"></div>
+                                        <span>Desktop</span>
+                                    </div>
+                                    <div class="device tablet">
+                                        <div class="device-screen"></div>
+                                        <span>Tablet</span>
+                                    </div>
+                                    <div class="device mobile">
+                                        <div class="device-screen"></div>
+                                        <span>Mobile</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="widget">
+                                <h3>Related Resources</h3>
+                                <ul class="resource-list">
+                                    <li><a href="#guide">Complete Responsive Design Guide</a></li>
+                                    <li><a href="#tools">Essential Tools & Frameworks</a></li>
+                                    <li><a href="#examples">Real-world Examples</a></li>
+                                    <li><a href="#testing">Cross-device Testing Tips</a></li>
+                                    <li><a href="#performance">Performance Optimization</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="widget newsletter-widget">
+                                <h3>Stay Updated</h3>
+                                <p>Get the latest responsive design tips and techniques delivered to your inbox.</p>
+                                <form class="newsletter-form">
+                                    <input type="email" placeholder="Enter your email" class="email-input">
+                                    <button type="submit" class="subscribe-btn">Subscribe</button>
+                                </form>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Grid -->
+            <section class="features-section">
+                <div class="features-container">
+                    <h2 class="section-title">Responsive Design Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">📱</div>
+                            <h3>Mobile First</h3>
+                            <p>Design for mobile devices first, then progressively enhance for larger screens.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🔄</div>
+                            <h3>Flexible Layouts</h3>
+                            <p>Grid and flexbox systems that adapt to any screen size automatically.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🎯</div>
+                            <h3>Touch Optimization</h3>
+                            <p>Button sizes and spacing optimized for touch interfaces and finger navigation.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">⚡</div>
+                            <h3>Performance</h3>
+                            <p>Optimized images and resources for faster loading on all devices.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>ResponsiveWeb</h4>
+                        <p>Creating beautiful, responsive web experiences for the modern internet.</p>
+                        <div class="social-links">
+                            <a href="#twitter" class="social-link">Twitter</a>
+                            <a href="#github" class="social-link">GitHub</a>
+                            <a href="#linkedin" class="social-link">LinkedIn</a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#tutorials">Tutorials</a></li>
+                            <li><a href="#docs">Documentation</a></li>
+                            <li><a href="#examples">Examples</a></li>
+                            <li><a href="#support">Support</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <p>hello@responsiveweb.com</p>
+                        <p>+1 (555) 123-4567</p>
+                        <p>San Francisco, CA</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 ResponsiveWeb. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>

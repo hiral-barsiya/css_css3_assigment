@@ -1,0 +1,120 @@
+Typography and Web Fonts - Theory Assignment
+
+Question 1: Explain the difference between web-safe fonts and custom web fonts. Why might you use a web-safe font over a custom font?
+
+Answer: 
+
+Web-Safe Fonts:
+Web-safe fonts are typefaces that are pre-installed on most operating systems and devices, ensuring they will display consistently across different browsers and platforms without requiring additional downloads.
+
+Common web-safe fonts include:
+- Serif: Times New Roman, Georgia, serif
+- Sans-serif: Arial, Helvetica, Verdana, sans-serif  
+- Monospace: Courier New, Monaco, monospace
+
+Characteristics:
+- Always available on user's system
+- No additional HTTP requests needed
+- Fast loading and rendering
+- Consistent fallback options
+- Limited design choices
+- May look dated or generic
+
+Custom Web Fonts:
+Custom web fonts are typefaces that are not pre-installed on users' systems and must be downloaded from a web server or font service (like Google Fonts, Adobe Fonts) to display properly.
+
+Characteristics:
+- Unlimited design possibilities
+- Brand-specific typography
+- Enhanced visual appeal and uniqueness
+- Requires additional HTTP requests
+- Potential loading delays
+- May fail to load due to network issues
+- Need fallback fonts specified
+
+When to use web-safe fonts over custom fonts:
+
+1. Performance Priority:
+   - When page load speed is critical
+   - For content-heavy websites where readability is paramount
+   - On mobile-first projects with bandwidth concerns
+
+2. Accessibility:
+   - When serving users with slow internet connections
+   - For users with disabilities who may use specialized browsers
+   - In environments with strict network restrictions
+
+3. Reliability:
+   - For essential information that must always be readable
+   - Legal documents or forms where text must display correctly
+   - Email templates (many email clients don't support custom fonts)
+
+4. Budget Constraints:
+   - When avoiding licensing costs for premium fonts
+   - For projects with minimal design requirements
+   - Quick prototypes or internal tools
+
+5. Technical Limitations:
+   - Legacy browser support requirements
+   - Systems with limited font loading capabilities
+   - When custom font loading cannot be properly optimized
+
+Question 2: What is the font-family property in CSS? How do you apply a custom Google Font to a webpage?
+
+Answer:
+
+The font-family Property:
+The font-family property in CSS specifies the typeface that should be used for text content. It accepts a list of font names in order of preference, creating a "font stack" where the browser will use the first available font.
+
+Syntax:
+font-family: "Primary Font", "Fallback Font", generic-family;
+
+Examples:
+font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-family: "Times New Roman", Times, serif;
+font-family: "Courier New", Courier, monospace;
+
+Key points:
+- Font names with spaces must be quoted
+- List fonts in order of preference (left to right)
+- Always include a generic family (serif, sans-serif, monospace, cursive, fantasy)
+- Browser uses the first available font in the list
+
+Applying Custom Google Fonts:
+
+Step 1: Choose fonts from Google Fonts (fonts.google.com)
+Select your desired fonts and styles/weights.
+
+Step 2: Link the fonts in your HTML
+Add the Google Fonts link in the <head> section:
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+
+Step 3: Apply the fonts in your CSS
+Use the font-family property to apply the custom fonts:
+
+/* For body text */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* For headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+Alternative method using @import in CSS:
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700&display=swap');
+
+Best Practices:
+1. Use font-display: swap for better performance
+2. Include preconnect links for faster loading
+3. Always provide fallback fonts
+4. Limit the number of font weights and styles to improve performance
+5. Consider using system font stacks for better performance:
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}

@@ -1,0 +1,81 @@
+CSS Selectors & Styling - Theory Assignment
+
+Question 1: What is a CSS selector? Provide examples of element, class, and ID selectors.
+
+Answer: A CSS selector is a pattern used to select and style HTML elements on a webpage. Selectors define which elements the CSS rules should apply to.
+
+Examples:
+
+1. Element Selector:
+   h1 { color: blue; }
+   This selects all <h1> elements.
+
+2. Class Selector:
+   .btn-primary { background-color: #007bff; }
+   This selects all elements with class="btn-primary".
+
+3. ID Selector:
+   #header { background-color: #f8f9fa; }
+   This selects the element with id="header".
+
+Question 2: Explain the concept of CSS specificity. How do conflicts between multiple styles get resolved?
+
+Answer: CSS specificity is a set of rules that determines which CSS rule is applied when multiple rules target the same element. It's calculated based on a point system:
+
+- Inline styles: 1000 points
+- IDs: 100 points each
+- Classes, attributes, and pseudo-classes: 10 points each
+- Elements and pseudo-elements: 1 point each
+
+When conflicts occur, the rule with higher specificity wins. If specificity is equal, the last rule in the source code takes precedence.
+
+Example:
+#nav .menu-item { color: red; }     /* Specificity: 110 */
+.menu-item { color: blue; }         /* Specificity: 10 */
+/* The first rule wins, text will be red */
+
+Question 3: What is the difference between internal, external, and inline CSS? Discuss the advantages and disadvantages of each approach.
+
+Answer:
+
+1. Inline CSS:
+   <p style="color: red; font-size: 16px;">Text</p>
+   
+   Advantages:
+   - Highest specificity
+   - Quick for testing
+   - Overrides other styles
+   
+   Disadvantages:
+   - Not reusable
+   - Mixes content with presentation
+   - Hard to maintain
+
+2. Internal CSS:
+   <style>
+     p { color: red; font-size: 16px; }
+   </style>
+   
+   Advantages:
+   - All styles in one file
+   - Good for single-page applications
+   - Faster loading (no external requests)
+   
+   Disadvantages:
+   - Not reusable across pages
+   - Makes HTML files larger
+   - Harder to maintain large projects
+
+3. External CSS:
+   <link rel="stylesheet" href="styles.css">
+   
+   Advantages:
+   - Reusable across multiple pages
+   - Separation of concerns
+   - Cacheable by browsers
+   - Easier to maintain
+   
+   Disadvantages:
+   - Additional HTTP request
+   - Render blocking
+   - Dependency on external file

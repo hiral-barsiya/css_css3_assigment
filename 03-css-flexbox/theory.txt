@@ -1,0 +1,72 @@
+CSS Flexbox - Theory Assignment
+
+Question 1: What is CSS Flexbox, and how is it useful for layout design? Explain the terms flex-container and flex-item.
+
+Answer: CSS Flexbox (Flexible Box Layout) is a one-dimensional layout method that allows you to arrange elements in rows or columns with flexible sizing and alignment capabilities. It's designed to provide an efficient way to distribute space and align items in a container, even when their size is unknown or dynamic.
+
+How Flexbox is useful for layout design:
+1. Easy alignment: Both horizontal and vertical alignment of elements
+2. Flexible sizing: Items can grow or shrink to fit available space
+3. Responsive design: Automatically adapts to different screen sizes
+4. Space distribution: Even spacing between items without complex calculations
+5. Order control: Change visual order without changing HTML structure
+6. Wrapping: Items can wrap to new lines when needed
+
+Key Terms:
+
+Flex Container (Parent):
+- The element with display: flex or display: inline-flex
+- Creates a flex formatting context
+- Controls the layout of its direct children
+- Has main axis (primary direction) and cross axis (perpendicular direction)
+
+Flex Item (Child):
+- Direct children of a flex container
+- Can grow, shrink, and be aligned based on flex properties
+- Automatically becomes flexible and can change size based on available space
+- Each item can have individual flex properties
+
+Question 2: Describe the properties justify-content, align-items, and flex-direction used in Flexbox.
+
+Answer:
+
+1. flex-direction:
+   Controls the direction of the main axis and the order of flex items.
+   
+   Values:
+   - row (default): Items are placed horizontally, left to right
+   - row-reverse: Items are placed horizontally, right to left
+   - column: Items are placed vertically, top to bottom
+   - column-reverse: Items are placed vertically, bottom to top
+   
+   Example:
+   .container { flex-direction: column; }
+
+2. justify-content:
+   Aligns flex items along the main axis (horizontal if flex-direction is row).
+   
+   Values:
+   - flex-start (default): Items align to the start of the main axis
+   - flex-end: Items align to the end of the main axis
+   - center: Items are centered along the main axis
+   - space-between: Equal space between items, no space at edges
+   - space-around: Equal space around items, including edges
+   - space-evenly: Equal space between and around all items
+   
+   Example:
+   .container { justify-content: space-between; }
+
+3. align-items:
+   Aligns flex items along the cross axis (vertical if flex-direction is row).
+   
+   Values:
+   - stretch (default): Items stretch to fill the container height
+   - flex-start: Items align to the start of the cross axis
+   - flex-end: Items align to the end of the cross axis
+   - center: Items are centered on the cross axis
+   - baseline: Items align based on their text baseline
+   
+   Example:
+   .container { align-items: center; }
+
+These properties work together to create flexible and responsive layouts with precise control over positioning and spacing.

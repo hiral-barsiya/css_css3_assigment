@@ -1,0 +1,117 @@
+Responsive Web Design with Media Queries - Theory Assignment
+
+Question 1: What are media queries in CSS, and why are they important for responsive design?
+
+Answer: Media queries are CSS3 features that allow you to apply different styles based on the characteristics of the device or browser displaying the content. They enable conditional application of CSS rules based on media features like screen width, height, orientation, resolution, and more.
+
+Syntax:
+@media media-type and (media-feature) {
+  /* CSS rules */
+}
+
+Why media queries are important for responsive design:
+
+1. Device Adaptability:
+   - Websites can automatically adjust to different screen sizes (desktop, tablet, mobile)
+   - Content remains accessible and readable across all devices
+   - Eliminates the need for separate mobile versions of websites
+
+2. Better User Experience:
+   - Content is optimized for each device type
+   - Navigation and interaction elements are appropriately sized
+   - Reading and browsing experience is enhanced on all devices
+
+3. Performance Benefits:
+   - Can hide or show content based on device capabilities
+   - Optimize images and resources for different screen resolutions
+   - Reduce bandwidth usage on mobile devices
+
+4. Future-Proofing:
+   - Websites adapt to new device sizes without code changes
+   - Consistent branding across all platforms
+   - Easier maintenance compared to separate mobile sites
+
+5. SEO Benefits:
+   - Google favors mobile-friendly websites
+   - Single URL for all devices improves SEO
+   - Better search rankings on mobile searches
+
+Common Media Features:
+- width / min-width / max-width: Viewport width
+- height / min-height / max-height: Viewport height
+- orientation: portrait or landscape
+- resolution: Screen pixel density
+- aspect-ratio: Viewport width-to-height ratio
+
+Question 2: Write a basic media query that adjusts the font size of a webpage for screens smaller than 600px.
+
+Answer:
+
+/* Base styles for larger screens */
+body {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+p {
+  font-size: 1rem;
+}
+
+/* Media query for screens smaller than 600px */
+@media (max-width: 599px) {
+  body {
+    font-size: 16px;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  h3 {
+    font-size: 1.25rem;
+  }
+  
+  p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+}
+
+Alternative approaches:
+
+/* Using min-width (mobile-first approach) */
+/* Base styles for mobile */
+body { font-size: 16px; }
+
+@media (min-width: 600px) {
+  body { font-size: 18px; }
+}
+
+/* Multiple breakpoints */
+@media (max-width: 480px) {
+  body { font-size: 14px; }
+}
+
+@media (min-width: 481px) and (max-width: 599px) {
+  body { font-size: 16px; }
+}
+
+@media (min-width: 600px) {
+  body { font-size: 18px; }
+}

@@ -1,0 +1,121 @@
+CSS Grid - Theory Assignment
+
+Question 1: Explain CSS Grid and how it differs from Flexbox. When would you use Grid over Flexbox?
+
+Answer: CSS Grid is a two-dimensional layout system that allows you to create complex layouts by defining rows and columns simultaneously. It provides precise control over both horizontal and vertical positioning of elements.
+
+Key differences between CSS Grid and Flexbox:
+
+CSS Grid:
+- Two-dimensional layout (handles both rows and columns)
+- Layout-first approach: define the grid structure, then place items
+- Explicit placement control: items can be positioned anywhere in the grid
+- Best for complex, structured layouts
+- Can create overlapping elements
+- Grid items can span multiple rows/columns
+- Works with both axes simultaneously
+
+Flexbox:
+- One-dimensional layout (either row or column, not both)
+- Content-first approach: items flow naturally based on content
+- Sequential flow: items follow document order by default
+- Best for component-level layouts and alignment
+- Items cannot overlap naturally
+- Focuses on space distribution and alignment
+- Works with main axis and cross axis
+
+When to use Grid over Flexbox:
+
+Use CSS Grid when:
+1. Creating page-level layouts (header, sidebar, main content, footer)
+2. Building two-dimensional layouts (like card grids, image galleries)
+3. You need precise control over both rows and columns
+4. Creating complex, magazine-style layouts
+5. Elements need to span multiple rows or columns
+6. You need to create overlapping elements
+7. The layout structure is more important than content flow
+
+Use Flexbox when:
+1. Building navigation bars or button groups
+2. Centering content vertically or horizontally
+3. Creating flexible component layouts
+4. Working with one-dimensional layouts
+5. Content should determine the layout
+6. You need items to grow/shrink based on available space
+7. Order of items might change based on screen size
+
+Question 2: Describe the grid-template-columns, grid-template-rows, and grid-gap properties. Provide examples of how to use them.
+
+Answer:
+
+1. grid-template-columns:
+   Defines the size and number of columns in a grid container.
+   
+   Syntax: grid-template-columns: <track-size> ...;
+   
+   Values:
+   - Fixed units: px, em, rem
+   - Flexible units: fr (fraction of available space)
+   - Intrinsic sizing: min-content, max-content, auto
+   - Functions: repeat(), minmax()
+   
+   Examples:
+   /* Three equal columns */
+   .grid { grid-template-columns: 1fr 1fr 1fr; }
+   /* or */ 
+   .grid { grid-template-columns: repeat(3, 1fr); }
+   
+   /* Fixed and flexible columns */
+   .grid { grid-template-columns: 200px 1fr 100px; }
+   
+   /* Responsive columns with minimum width */
+   .grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+
+2. grid-template-rows:
+   Defines the size and number of rows in a grid container.
+   
+   Syntax: grid-template-rows: <track-size> ...;
+   
+   Examples:
+   /* Three rows with specific heights */
+   .grid { grid-template-rows: 100px 200px 100px; }
+   
+   /* Auto-sized rows */
+   .grid { grid-template-rows: auto 1fr auto; }
+   
+   /* Repeat pattern */
+   .grid { grid-template-rows: repeat(4, 150px); }
+   
+   /* Mixed sizing */
+   .grid { grid-template-rows: 60px 1fr minmax(100px, auto); }
+
+3. grid-gap (now gap):
+   Sets the spacing between grid rows and columns.
+   
+   Syntax: 
+   gap: <row-gap> <column-gap>;
+   gap: <gap>; (same for both)
+   
+   Examples:
+   /* Same gap for rows and columns */
+   .grid { gap: 20px; }
+   
+   /* Different gaps for rows and columns */
+   .grid { gap: 30px 15px; } /* 30px row gap, 15px column gap */
+   
+   /* Using separate properties */
+   .grid { 
+     row-gap: 25px;
+     column-gap: 10px;
+   }
+
+Complete Grid Example:
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 250px);
+  gap: 20px;
+  padding: 20px;
+}
+
+This creates a 3x3 grid where each cell is equal width (1fr) and 250px tall, with 20px spacing between all items.

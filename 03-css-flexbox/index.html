@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Layout - CSS Flexbox Lab</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>FlexLayout</h1>
+                </div>
+                <nav class="nav">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="btn-secondary">Login</button>
+                    <button class="btn-primary">Sign Up</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-container">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-content">
+                    <h3>Quick Links</h3>
+                    <ul class="sidebar-menu">
+                        <li><a href="#dashboard" class="sidebar-link">Dashboard</a></li>
+                        <li><a href="#analytics" class="sidebar-link">Analytics</a></li>
+                        <li><a href="#projects" class="sidebar-link">Projects</a></li>
+                        <li><a href="#team" class="sidebar-link">Team</a></li>
+                        <li><a href="#settings" class="sidebar-link">Settings</a></li>
+                    </ul>
+
+                    <div class="sidebar-widget">
+                        <h4>Recent Activity</h4>
+                        <div class="activity-item">
+                            <div class="activity-icon">📊</div>
+                            <div class="activity-text">
+                                <p>New report generated</p>
+                                <span>2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">👥</div>
+                            <div class="activity-text">
+                                <p>Team member added</p>
+                                <span>5 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">🚀</div>
+                            <div class="activity-text">
+                                <p>Project deployed</p>
+                                <span>1 day ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <section class="content">
+                <div class="content-header">
+                    <h2>Welcome to FlexLayout Dashboard</h2>
+                    <p>Explore the power of CSS Flexbox in modern web layouts</p>
+                </div>
+
+                <!-- Flexbox Demonstration Cards -->
+                <div class="demo-section">
+                    <h3>Flexbox Properties Demonstration</h3>
+                    
+                    <!-- justify-content demos -->
+                    <div class="property-demo">
+                        <h4>justify-content: flex-start</h4>
+                        <div class="flex-demo justify-start">
+                            <div class="flex-item">Item 1</div>
+                            <div class="flex-item">Item 2</div>
+                            <div class="flex-item">Item 3</div>
+                        </div>
+                    </div>
+
+                    <div class="property-demo">
+                        <h4>justify-content: center</h4>
+                        <div class="flex-demo justify-center">
+                            <div class="flex-item">Item 1</div>
+                            <div class="flex-item">Item 2</div>
+                            <div class="flex-item">Item 3</div>
+                        </div>
+                    </div>
+
+                    <div class="property-demo">
+                        <h4>justify-content: space-between</h4>
+                        <div class="flex-demo justify-between">
+                            <div class="flex-item">Item 1</div>
+                            <div class="flex-item">Item 2</div>
+                            <div class="flex-item">Item 3</div>
+                        </div>
+                    </div>
+
+                    <div class="property-demo">
+                        <h4>justify-content: space-around</h4>
+                        <div class="flex-demo justify-around">
+                            <div class="flex-item">Item 1</div>
+                            <div class="flex-item">Item 2</div>
+                            <div class="flex-item">Item 3</div>
+                        </div>
+                    </div>
+
+                    <!-- align-items demos -->
+                    <div class="property-demo">
+                        <h4>align-items: flex-start</h4>
+                        <div class="flex-demo align-start tall">
+                            <div class="flex-item">Item 1</div>
+                            <div class="flex-item tall-item">Tall Item 2</div>
+                            <div class="flex-item">Item 3</div>
+                        </div>
+                    </div>
+
+                    <div class="property-demo">
+                        <h4>align-items: center</h4>
+                        <div class="flex-demo align-center tall">
+                            <div class="flex-item">Item 1</div>
+                            <div class="flex-item tall-item">Tall Item 2</div>
+                            <div class="flex-item">Item 3</div>
+                        </div>
+                    </div>
+
+                    <!-- flex-direction demos -->
+                    <div class="property-demo">
+                        <h4>flex-direction: column</h4>
+                        <div class="flex-demo flex-column">
+                            <div class="flex-item">Item 1</div>
+                            <div class="flex-item">Item 2</div>
+                            <div class="flex-item">Item 3</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature Cards -->
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h4>Precise Alignment</h4>
+                        <p>Control exactly how elements align both horizontally and vertically with ease.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h4>Responsive Design</h4>
+                        <p>Automatically adapt to different screen sizes without complex media queries.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h4>Flexible Sizing</h4>
+                        <p>Items grow and shrink intelligently based on available space.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h4>Beautiful Layouts</h4>
+                        <p>Create stunning layouts that look great on any device or screen size.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>FlexLayout</h4>
+                    <p>Demonstrating the power of CSS Flexbox for modern web layouts.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#docs">Documentation</a></li>
+                        <li><a href="#tutorials">Tutorials</a></li>
+                        <li><a href="#examples">Examples</a></li>
+                        <li><a href="#support">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>hello@flexlayout.com</p>
+                    <p>+1 (555) 123-4567</p>
+                    <p>San Francisco, CA</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FlexLayout. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

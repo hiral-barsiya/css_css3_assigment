@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Art of Typography - Web Fonts Lab</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <article class="blog-post">
+        <!-- Header -->
+        <header class="post-header">
+            <div class="header-background"></div>
+            <div class="header-content">
+                <div class="post-meta">
+                    <span class="post-category">Design</span>
+                    <span class="post-date">March 15, 2025</span>
+                    <span class="read-time">8 min read</span>
+                </div>
+                <h1 class="post-title">The Art of Typography in Modern Web Design</h1>
+                <p class="post-subtitle">How thoughtful font choices and typographic hierarchy transform digital experiences and create lasting impressions on your audience.</p>
+                <div class="author-info">
+                    <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100" 
+                         alt="Author" class="author-avatar">
+                    <div class="author-details">
+                        <span class="author-name">Sarah Chen</span>
+                        <span class="author-title">Senior UX Designer</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="post-content">
+            <div class="content-container">
+                <!-- Introduction -->
+                <section class="content-section">
+                    <p class="lead-paragraph">Typography is the art and technique of arranging type to make written language legible, readable, and appealing when displayed. In the digital age, web typography has evolved from basic system fonts to sophisticated custom typefaces that define brand identity and enhance user experience.</p>
+
+                    <p>The careful selection of fonts, their sizes, spacing, and hierarchy creates a visual rhythm that guides readers through content effortlessly. This comprehensive guide explores the principles of effective web typography and demonstrates how different font combinations can dramatically impact the perception and effectiveness of your design.</p>
+                </section>
+
+                <!-- Typography Showcase -->
+                <section class="typography-showcase">
+                    <h2>Font Pairing Demonstrations</h2>
+                    
+                    <div class="font-demo-grid">
+                        <div class="font-demo-card elegant-serif">
+                            <div class="font-sample">
+                                <h3>Elegant Serif</h3>
+                                <p class="font-description">Playfair Display + Inter</p>
+                                <p class="sample-text">Perfect for editorial content, luxury brands, and sophisticated layouts. The contrast between the decorative serif headings and clean sans-serif body creates visual interest while maintaining readability.</p>
+                            </div>
+                        </div>
+
+                        <div class="font-demo-card modern-sans">
+                            <div class="font-sample">
+                                <h3>Modern Sans-Serif</h3>
+                                <p class="font-description">Inter Weight Variations</p>
+                                <p class="sample-text">Contemporary and clean, this approach uses varying weights of the same typeface family to create hierarchy. Ideal for tech companies, startups, and minimalist designs.</p>
+                            </div>
+                        </div>
+
+                        <div class="font-demo-card monospace-accent">
+                            <div class="font-sample">
+                                <h3>Technical & Creative</h3>
+                                <p class="font-description">JetBrains Mono + Inter</p>
+                                <p class="sample-text">Combining monospace fonts with traditional typography creates unique character. Perfect for developer portfolios, tech blogs, and creative agencies wanting to show their technical expertise.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Content Sections -->
+                <section class="content-section">
+                    <h2>The Psychology of Typography</h2>
+                    
+                    <p>Typography does more than just present information—it conveys emotion, establishes credibility, and influences behavior. The fonts you choose send subconscious messages about your brand's personality and values.</p>
+
+                    <blockquote class="pull-quote">
+                        "Typography is what language looks like. It gives voice to the silence of words, and creates the personality of the page."
+                        <cite>— Ellen Lupton</cite>
+                    </blockquote>
+
+                    <h3>Serif vs. Sans-Serif: The Eternal Debate</h3>
+                    
+                    <div class="comparison-grid">
+                        <div class="comparison-item serif-example">
+                            <h4>Serif Fonts</h4>
+                            <p class="example-text">Serif fonts have small decorative strokes that extend from the main strokes of letters. They're often associated with tradition, reliability, and academic authority.</p>
+                            <ul class="characteristics-list">
+                                <li>Traditional and trustworthy</li>
+                                <li>Great for long-form reading</li>
+                                <li>Conveys established authority</li>
+                                <li>Popular in print media</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="comparison-item sans-serif-example">
+                            <h4>Sans-Serif Fonts</h4>
+                            <p class="example-text">Sans-serif fonts lack the decorative strokes, creating cleaner, more modern appearance. They're associated with simplicity, modernity, and accessibility.</p>
+                            <ul class="characteristics-list">
+                                <li>Modern and minimalist</li>
+                                <li>Excellent screen readability</li>
+                                <li>Conveys innovation</li>
+                                <li>Versatile across devices</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Typography Scale -->
+                <section class="content-section">
+                    <h2>Creating Typographic Hierarchy</h2>
+                    
+                    <p>A well-designed typographic scale creates clear information hierarchy, guiding readers through your content in a logical flow. Here's how different heading levels work together:</p>
+
+                    <div class="hierarchy-demo">
+                        <h1 class="demo-h1">Heading Level 1</h1>
+                        <p class="hierarchy-note">Primary page title - largest and most prominent</p>
+                        
+                        <h2 class="demo-h2">Heading Level 2</h2>
+                        <p class="hierarchy-note">Section headers - establishes main content areas</p>
+                        
+                        <h3 class="demo-h3">Heading Level 3</h3>
+                        <p class="hierarchy-note">Subsection headers - breaks down section content</p>
+                        
+                        <h4 class="demo-h4">Heading Level 4</h4>
+                        <p class="hierarchy-note">Minor headers - for detailed subdivisions</p>
+                        
+                        <p class="demo-paragraph">Body paragraph - the foundation of your content, optimized for comfortable reading with proper line height, spacing, and font size for extended reading sessions.</p>
+                        
+                        <p class="demo-small">Small text - for captions, footnotes, and supplementary information that supports but doesn't compete with main content.</p>
+                    </div>
+                </section>
+
+                <!-- Technical Details -->
+                <section class="content-section">
+                    <h2>Technical Implementation</h2>
+                    
+                    <p>Modern web typography leverages advanced CSS features to create responsive, accessible, and performant text experiences. Here are the key technical considerations:</p>
+
+                    <h3>Font Loading Strategies</h3>
+                    <div class="code-example">
+                        <code class="code-block">
+/* Font loading optimization */
+@font-face {
+  font-family: 'Custom Font';
+  src: url('font.woff2') format('woff2');
+  font-display: swap;
+}
+
+/* System font stack for performance */
+font-family: -apple-system, BlinkMacSystemFont,
+  'Segoe UI', Roboto, 'Helvetica Neue',
+  Arial, sans-serif;
+                        </code>
+                    </div>
+
+                    <h3>Responsive Typography</h3>
+                    <p>Using CSS clamp() and viewport units, we can create truly responsive typography that scales smoothly across all device sizes:</p>
+                    
+                    <div class="code-example">
+                        <code class="code-block">
+/* Fluid typography that scales with viewport */
+h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.2;
+}
+
+/* Responsive body text */
+body {
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  line-height: 1.6;
+}
+                        </code>
+                    </div>
+                </section>
+
+                <!-- Best Practices -->
+                <section class="content-section">
+                    <h2>Typography Best Practices</h2>
+                    
+                    <div class="best-practices-grid">
+                        <div class="practice-card">
+                            <div class="practice-icon">📏</div>
+                            <h4>Optimal Line Length</h4>
+                            <p>Keep line lengths between 45-75 characters for comfortable reading. Too short creates choppy rhythm, too long causes eye strain.</p>
+                        </div>
+                        
+                        <div class="practice-card">
+                            <h4 class="practice-icon">📐</h4>
+                            <h4>Line Height</h4>
+                            <p>Use 1.4-1.6 line height for body text. Headings can use tighter spacing (1.1-1.3) for better visual impact.</p>
+                        </div>
+                        
+                        <div class="practice-card">
+                            <div class="practice-icon">🎨</div>
+                            <h4>Contrast & Color</h4>
+                            <p>Ensure sufficient contrast (4.5:1 minimum) for accessibility. Use color purposefully, not just for decoration.</p>
+                        </div>
+                        
+                        <div class="practice-card">
+                            <div class="practice-icon">📱</div>
+                            <h4>Mobile Optimization</h4>
+                            <p>Increase font sizes on mobile devices. Minimum 16px for body text to prevent iOS zoom behavior.</p>
+                        </div>
+                        
+                        <div class="practice-card">
+                            <div class="practice-icon">⚡</div>
+                            <h4>Performance</h4>
+                            <p>Limit font variations, use font-display: swap, and consider system fonts for critical content.</p>
+                        </div>
+                        
+                        <div class="practice-card">
+                            <div class="practice-icon">♿</div>
+                            <h4>Accessibility</h4>
+                            <p>Test with screen readers, ensure scalability, and maintain readability at 200% zoom.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Font Pairing Guide -->
+                <section class="content-section">
+                    <h2>Font Pairing Principles</h2>
+                    
+                    <p>Successful font pairing creates harmony while establishing clear hierarchy. Here are proven strategies for combining typefaces:</p>
+
+                    <div class="pairing-examples">
+                        <div class="pairing-rule">
+                            <h4>1. Contrast in Style</h4>
+                            <div class="pairing-demo contrast-demo">
+                                <h3 class="serif-heading">Elegant Serif Heading</h3>
+                                <p class="sans-body">Paired with clean, readable sans-serif body text creates sophisticated contrast while maintaining excellent readability throughout long passages of content.</p>
+                            </div>
+                        </div>
+
+                        <div class="pairing-rule">
+                            <h4>2. Same Family Variations</h4>
+                            <div class="pairing-demo family-demo">
+                                <h3 class="inter-bold">Inter Bold for Headers</h3>
+                                <p class="inter-regular">Inter Regular for body text creates cohesive design with clear hierarchy using weight variations within the same type family.</p>
+                            </div>
+                        </div>
+
+                        <div class="pairing-rule">
+                            <h4>3. Complementary Personalities</h4>
+                            <div class="pairing-demo personality-demo">
+                                <h3 class="display-heading">Expressive Display Font</h3>
+                                <p class="neutral-body">Balanced with neutral, highly legible body font ensures personality without sacrificing readability or user experience.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Conclusion -->
+                <section class="content-section conclusion">
+                    <h2>The Future of Web Typography</h2>
+                    
+                    <p>As web technology continues to evolve, typography becomes increasingly sophisticated. Variable fonts allow for fine-tuned control over weight, width, and optical size, while improved browser support enables more creative and performant typographic experiences.</p>
+
+                    <p class="closing-thought">Remember: great typography is invisible. When readers are engaged with your content without noticing the design choices, you've achieved typographic success. The goal is always to enhance communication, not overshadow it.</p>
+
+                    <div class="article-tags">
+                        <span class="tag">Typography</span>
+                        <span class="tag">Web Design</span>
+                        <span class="tag">User Experience</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Fonts</span>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="post-footer">
+            <div class="footer-content">
+                <div class="author-bio">
+                    <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=120" 
+                         alt="Sarah Chen" class="bio-avatar">
+                    <div class="bio-text">
+                        <h4>About Sarah Chen</h4>
+                        <p>Sarah is a Senior UX Designer with over 8 years of experience in digital product design. She specializes in typography, information architecture, and creating accessible user experiences for web and mobile applications.</p>
+                        <div class="social-links">
+                            <a href="#twitter" class="social-link">Twitter</a>
+                            <a href="#linkedin" class="social-link">LinkedIn</a>
+                            <a href="#dribbble" class="social-link">Dribbble</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="related-articles">
+                    <h4>Related Articles</h4>
+                    <div class="related-grid">
+                        <article class="related-card">
+                            <h5>Color Theory in Digital Design</h5>
+                            <p>Understanding how color psychology affects user behavior and conversion rates.</p>
+                            <span class="read-time">6 min read</span>
+                        </article>
+                        <article class="related-card">
+                            <h5>Responsive Design Patterns</h5>
+                            <p>Modern approaches to creating layouts that work across all device sizes.</p>
+                            <span class="read-time">7 min read</span>
+                        </article>
+                        <article class="related-card">
+                            <h5>Accessibility in Web Design</h5>
+                            <p>Building inclusive digital experiences that work for everyone.</p>
+                            <span class="read-time">9 min read</span>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Typography Blog. Demonstrating beautiful web typography.</p>
+            </div>
+        </footer>
+    </article>
+</body>
+</html>
